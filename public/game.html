@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <title>Detail hry</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="game-page">
+
+    <div class="game-header">
+        <img id="gameImage">
+        <div class="game-text">
+            <h1 id="gameTitle"></h1>
+            <p id="gameDesc"></p>
+            <p><strong>Žánr:</strong> <span id="gameGenre"></span></p>
+            <p><strong>Rok vydání:</strong> <span id="gameYear"></span></p>
+            <p><strong>Průměrná cena:</strong> <span id="gamePrice"></span></p>
+        </div>
+    </div>
+
+    <hr>
+
+    <h2>Průměrné hodnocení hráčů</h2>
+    <div id="average"></div>
+
+    <h2>Ohodnoť hru</h2>
+
+    <div class="rating-group">
+        <p>Grafika</p>
+        <div class="stars" data-type="graphics">
+    <span data-value="1">★</span>
+    <span data-value="2">★</span>
+    <span data-value="3">★</span>
+    <span data-value="4">★</span>
+    <span data-value="5">★</span>
+</div>
+
+
+        <p>Hratelnost</p>
+        <div class="stars" data-type="gameplay">
+    <span data-value="1">★</span>
+    <span data-value="2">★</span>
+    <span data-value="3">★</span>
+    <span data-value="4">★</span>
+    <span data-value="5">★</span>
+</div>
+
+
+        <p>Příběh</p>
+       <div class="stars" data-type="story">
+    <span data-value="1">★</span>
+    <span data-value="2">★</span>
+    <span data-value="3">★</span>
+    <span data-value="4">★</span>
+    <span data-value="5">★</span>
+</div>
+
+
+        <p>Zvuk</p>
+        <div class="stars" data-type="sound">
+    <span data-value="1">★</span>
+    <span data-value="2">★</span>
+    <span data-value="3">★</span>
+    <span data-value="4">★</span>
+    <span data-value="5">★</span>
+</div>
+
+
+        <p>Znovuhratelnost</p>
+        <div class="stars" data-type="replay">
+    <span data-value="1">★</span>
+    <span data-value="2">★</span>
+    <span data-value="3">★</span>
+    <span data-value="4">★</span>
+    <span data-value="5">★</span>
+</div>
+
+    </div>
+
+    <button onclick="submitRating()">Odeslat hodnocení</button>
+
+</div>
+
+<script src="script.js"></script>
+<script>
+document.querySelectorAll('.stars').forEach(group => {
+    const stars = group.querySelectorAll('span');
+
+    stars.forEach(star => {
+        star.addEventListener('click', () => {
+            const value = parseInt(star.dataset.value);
+
+            stars.forEach(s => s.classList.remove('active'));
+
+            for (let i = 0; i < value; i++) {
+                stars[i].classList.add('active');
+            }
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+

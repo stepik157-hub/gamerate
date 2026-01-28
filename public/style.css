@@ -1,0 +1,477 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+* {
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    margin: 0;
+    color: white;
+    background: radial-gradient(circle at top, #0f1b2e 0%, #060b14 60%, #04070d 100%);
+}
+
+
+/* jemný pohyb pozadí */
+body::before {
+    content: "";
+    position: fixed;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(255,255,255,0.03) 1px, transparent 1px);
+    background-size: 60px 60px;
+    animation: moveBg 60s linear infinite;
+    z-index: -1;
+}
+
+@keyframes moveBg {
+    from { transform: translate(0,0); }
+    to { transform: translate(-300px,-300px); }
+}
+
+
+
+.top {
+    text-align: center;
+    padding: 40px;
+    background: #1e293b;
+}
+
+.games-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    padding: 40px;
+}
+
+.game-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 18px;
+    cursor: pointer;
+    backdrop-filter: blur(10px);
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.08);
+    transition: 0.3s ease;
+}
+
+.game-card:hover {
+    transform: translateY(-6px) scale(1.03);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+}
+
+.game-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.game-card h2 {
+    text-align: center;
+    padding: 15px;
+}
+.game-detail {
+    max-width: 600px;
+    margin: 50px auto;
+    background: #1e293b;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+.stars {
+    display: flex;
+    gap: 8px;
+    font-size: 34px;
+    cursor: pointer;
+}
+
+.stars span {
+    transition: transform 0.2s, color 0.2s;
+    color: #555;
+}
+
+.stars span:hover {
+    transform: scale(1.2);
+    color: #ffd700;
+}
+
+.stars span.active {
+    color: #ffd700;
+}
+
+button, .btn {
+    background: #ffd000;
+    color: black;
+    border: none;
+    padding: 14px 28px;
+    border-radius: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.25s;
+    box-shadow: 0 10px 25px rgba(255,208,0,0.25);
+}
+
+button:hover, .btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 35px rgba(255,208,0,0.4);
+}
+
+.hero {
+    text-align: center;
+    padding: 120px 20px 80px;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.9)),
+                url("images/hero.jpg") center/cover no-repeat;
+}
+
+
+.hero h1 {
+    font-size: 60px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 20px;
+    color: #cbd5e1;
+}
+
+.games-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 35px;
+    padding: 10px 50px 50px; /* MENŠÍ mezera nahoře */
+    margin-top: -40px;
+}
+
+.stars span {
+    font-size: 28px;
+    cursor: pointer;
+    color: #555;
+    transition: 0.2s;
+}
+
+.stars span.active {
+    color: #ffd000;
+    transform: scale(1.2);
+}
+
+.card-info h2 {
+    margin: 0;
+    font-size: 28px;
+}
+
+.card-info p {
+    margin: 5px 0 0;
+    color: #e2e8f0;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #94a3b8;
+}
+.game-header {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.game-header img {
+    width: 350px;
+    border-radius: 15px;
+}
+
+.game-text {
+    max-width: 500px;
+}
+.about {
+    text-align: center;
+    padding: 40px;
+    background: #1e293b;
+}
+.hero {
+    height: 60vh;
+    background: url("images/hero.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+}
+
+.hero h1 {
+    font-size: 70px;
+    margin: 0;
+}
+
+.hero p {
+    font-size: 24px;
+    color: #e2e8f0;
+}
+
+.about {
+    text-align: center;
+    padding: 60px 20px;
+    background: #111827;
+}
+
+.about h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.about p {
+    max-width: 800px;
+    margin: auto;
+    color: #cbd5e1;
+    font-size: 18px;
+}
+
+.coming-soon {
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(135deg, #1e293b, #0f172a);
+}
+
+.coming-soon h2 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.coming-soon p {
+    font-size: 20px;
+    color: #cbd5e1;
+    max-width: 800px;
+    margin: auto;
+}
+.feedback {
+    padding: 70px 20px;
+    text-align: center;
+    background: #0f172a;
+}
+
+.feedback textarea {
+    width: 60%;
+    height: 80px;
+    border-radius: 10px;
+    border: none;
+    padding: 10px;
+    margin-top: 15px;
+    font-size: 16px;
+}
+
+.feedback button {
+    margin-top: 10px;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 8px;
+    background: gold;
+    cursor: pointer;
+}
+
+.comment {
+    background: #1e293b;
+    margin: 15px auto;
+    padding: 15px;
+    border-radius: 10px;
+    max-width: 600px;
+}
+
+.coming-soon {
+    padding: 100px 20px;
+    text-align: center;
+    background: linear-gradient(135deg, #1e293b, #0f172a);
+}
+
+.coming-soon ul {
+    list-style: none;
+    padding: 0;
+    font-size: 20px;
+    color: #cbd5e1;
+}
+
+.coming-soon li {
+    margin: 15px 0;
+}
+.hero {
+    position: relative;
+    height: 60vh;
+    background: url("images/hero.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.35);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 900px;
+    padding: 20px;
+}
+
+.hero h1 {
+    font-size: 90px;
+    margin: 0;
+    letter-spacing: 3px;
+}
+
+.hero p {
+    font-size: 26px;
+    color: #e2e8f0;
+    margin: 20px 0 30px;
+}
+
+.hero-btn {
+    display: inline-block;
+    padding: 15px 40px;
+    background: gold;
+    color: black;
+    font-size: 20px;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    transform: scale(1.08);
+}
+/* === FIX COMMUNITY FEEDBACK BUTTON ALIGN === */
+
+.feedback-form {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.feedback-form textarea,
+.feedback-form input {
+    height: 48px;
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: none;
+    font-size: 16px;
+}
+
+.feedback-form button {
+    height: 48px;
+    padding: 0 20px;
+    border-radius: 8px;
+    background: #ffd000;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+/* === FIX HERO OVERLAY (aby byly vidět hry) === */
+.games-section {
+    margin-top: -120px;
+    position: relative;
+    z-index: 5;
+}
+
+/* === FIX COMMUNITY FEEDBACK POSITION === */
+.feedback-section {
+    margin-top: 40px;
+}
+.section {
+    padding: 70px 20px;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 36px;
+    margin-bottom: 25px;
+    font-weight: 700;
+}
+.game-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 18px;
+}
+
+.game-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.game-card:hover img {
+    transform: scale(1.06);
+}
+
+/* spodní glass pruh */
+.game-card h3 {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    margin: 0;
+    padding: 14px 18px;
+    font-size: 20px;
+    color: white;
+
+    background: rgba(0, 0, 0, 0.45);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+
+    border-top: 1px solid rgba(255,255,255,0.1);
+}
+.game-card a {
+    text-decoration: none;
+    color: white;
+}
+
+.game-card a:hover {
+    color: #ffd60a; /* žlutá při najetí myší */
+}
+.game-card a {
+    color: #8b5cf6;   /* tvoje fialová */
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.game-card a:hover {
+    color: #ffd60a;   /* žlutá při hoveru */
+}
+.game-card a,
+.game-card a:visited,
+.game-card a:active {
+    color: #8b5cf6;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.game-card a:hover {
+    color: #ffd60a;
+}
+a,
+a:visited,
+a:active {
+    color: #8b5cf6 !important;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+a:hover {
+    color: #ffd60a !important;
+}

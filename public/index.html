@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <title>GameRate</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+        <h1>GameRate</h1>
+        <p>The place where players decide which games are worth playing</p>
+        <a href="#games" class="hero-btn">Explore Games ↓</a>
+    </div>
+</header>
+
+
+<section class="about">
+    <h2>Why GameRate?</h2>
+    <p>
+        Players from around the world rate games based on graphics, gameplay,
+        story, sound and replayability.  
+        No paid reviews. Only real opinions.
+    </p>
+</section>
+
+<section id="games" class="games-grid">
+
+
+    <a href="game.html?name=fortnite" class="game-card">
+        <img src="images/fortnite.jpg">
+        <div class="card-info">
+            <h2>Fortnite</h2>
+            <p>Fast-paced Battle Royale action</p>
+        </div>
+    </a>
+
+    <a href="game.html?name=minecraft" class="game-card">
+        <img src="images/minecraft.jpg">
+        <div class="card-info">
+            <h2>Minecraft</h2>
+            <p>Unlimited sandbox creativity</p>
+        </div>
+    </a>
+
+    <a href="game.html?name=gta5" class="game-card">
+        <img src="images/gta5.jpg">
+        <div class="card-info">
+            <h2>GTA V</h2>
+            <p>Open world full of possibilities</p>
+        </div>
+    </a>
+
+    <a href="game.html?name=wot" class="game-card">
+        <img src="images/wot.jpg">
+        <div class="card-info">
+            <h2>World of Tanks</h2>
+            <p>Online tank battles</p>
+        </div>
+    </a>
+
+    <a href="game.html?name=lemans" class="game-card">
+        <img src="images/lemans.jpg">
+        <div class="card-info">
+            <h2>Le Mans Ultimate</h2>
+            <p>Realistic racing simulator</p>
+        </div>
+    </a>
+
+</section>
+<section class="feedback">
+    <h2>💬 Community Feedback</h2>
+    <p>Tell us what we should improve or which game we should add next.</p>
+
+    <textarea id="commentText" placeholder="Write your idea here..."></textarea>
+    <button onclick="sendComment()">Send</button>
+
+    <div id="commentsList"></div>
+</section>
+
+<section class="coming-soon">
+    <h2>🚀 Coming Soon</h2>
+    <ul>
+        <li>User accounts and profiles</li>
+        <li>Global game ranking</li>
+        <li>More games added weekly</li>
+        <li>Advanced statistics and charts</li>
+    </ul>
+</section>
+
+<script src="comments.js"></script>
+
+
+<section class="coming-soon">
+    <h2>🚀 Coming Soon</h2>
+    <p>
+        More games, global rankings, user accounts and advanced statistics.
+        GameRate is just getting started.
+    </p>
+</section>
+
+<footer>
+    © 2026 GameRate • Made by players for players
+</footer>
+
+</body>
+</html>
+
+
+
